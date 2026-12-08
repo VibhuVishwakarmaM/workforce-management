@@ -1,0 +1,35 @@
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs & Temp
+*.log
+*.tmp
+
+# Environment & Secrets (monorepo-wide)
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.pem
+*.p8
+*.p12
+*.jks
+*.keystore
+
+# Supabase CLI local state
+supabase/.temp/
+supabase/.branches/
+
+# Future Web / Node artifacts
+node_modules/
+dist/
